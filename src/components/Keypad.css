@@ -1,0 +1,17 @@
+.keypad {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+}
+
+.keypad button {
+  height: 70px;
+}
+
+.keypad button:first-child {
+  grid-column: span 2;
+}
+
+.keypad button:nth-last-child(3) {
+  grid-column: span 2;
+}

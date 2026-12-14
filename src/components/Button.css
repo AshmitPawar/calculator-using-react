@@ -1,0 +1,27 @@
+.btn {
+  border: none;
+  border-radius: 14px;
+  font-size: 22px;
+  font-weight: bold;
+  cursor: pointer;
+  background: #3f4c63;
+  color: white;
+}
+
+.operator {
+  background: #56637d;
+  color: #ffb199;
+}
+
+.equal {
+  background: #f29a80;
+  color: black;
+}
+
+.clear {
+  background: #8b4f78;
+}
+
+.delete {
+  background: #2c3447;
+}

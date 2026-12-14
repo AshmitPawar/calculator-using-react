@@ -1,0 +1,22 @@
+body {
+  margin: 0;
+  background: #066f72;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  font-family: Arial, sans-serif;
+}
+
+.calculator {
+  width: 350px;
+  background: #2f3b52;
+  border-radius: 30px;
+  padding: 25px;
+}
+
+h1 {
+  text-align: center;
+  color: white;
+  margin-bottom: 20px;
+}
